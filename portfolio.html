@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec">
+
+  <meta name="description" content="Explore product case studies, business ideas and experiments by Shikhar Jolly.">
+
+  <meta property="og:title" content="Portfolio — Idea Atlas">
+  <meta property="og:description" content="Ideas explored. Problems understood. Products imagined.">
+
+  <title>Portfolio — Idea Atlas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+  <div class="topline">
+    <span>AN INDEPENDENT PUBLICATION</span>
+    <span class="topline-right">CURIOUS BY DEFAULT <span class="spark">✳</span></span>
+  </div>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Idea Atlas home">
+      <span class="brand-mark">ia</span>
+      <span>idea atlas<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#latest">Read</a>
+      <a href="index.html#topics">Explore topics</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="index.html#about">About</a>
+      <a href="mailto:jollyshikhar@gmail.com">Contact</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <section class="portfolio-hero wrap">
+
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        BEYOND THE NOTEBOOK
+      </p>
+
+      <h1>Ideas into<br><em>experiences.</em></h1>
+
+      <p>
+        A collection of product explorations, business problems,
+        AI experiments and ideas brought to life.
+      </p>
+
+    </section>
+
+
+    <section class="portfolio-projects wrap">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE WORKBOOK</p>
+          <h2>Things worth <em>building.</em></h2>
+        </div>
+      </div>
+
+      <div id="portfolio-filters" class="portfolio-filters">
+        <button class="filter active" data-filter="All">All</button>
+      </div>
+
+      <div id="portfolio-grid" class="portfolio-grid">
+        <p>Loading projects...</p>
+      </div>
+
+      <p id="portfolio-empty" hidden>
+        No projects found in this category.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ia</span>
+      <span>idea atlas<span class="brand-dot">.</span></span>
+    </a>
+
+    <span>MADE WITH CURIOSITY <span class="spark">✳</span></span>
+
+    <a href="#" class="back-top">BACK TO TOP ↑</a>
+
+    <span class="copyright">
+      © <span id="year"></span> IDEA ATLAS
+    </span>
+
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="portfolio.js" defer></script>
+
+</body>
+</html>
