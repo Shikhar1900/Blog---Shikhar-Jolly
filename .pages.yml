@@ -1,8 +1,92 @@
+media:
+  input: media
+  output: /media
+
+content:
+  - name: articles
+    label: Articles
+    type: file
+    path: content/articles.json
+    format: json
+    fields:
+      - name: articles
+        label: Articles
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: URL slug
+            type: string
+            required: true
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Tech
+                - Business
+                - Ideas
+          - name: date
+            label: Publication date
+            type: date
+          - name: readingTime
+            label: Reading time (minutes)
+            type: number
+          - name: featured
+            label: Featured on homepage
+            type: boolean
+          - name: excerpt
+            label: Short summary
+            type: text
+          - name: coverLabel
+            label: Cover label
+            type: string
+          - name: coverImage
+            label: Cover image
+            type: image
+            options:
+              path: /
+              extensions: [jpg, jpeg, png, webp]
+          - name: body
+            label: Article body
+            type: rich-text
+            options:
+              format: markdown
+              path: /
+              extensions: [jpg, jpeg, png, webp]
+
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: siteName
+        label: Website name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: author
+        label: Author name
+        type: string
+      - name: description
+        label: Website description
+        type: text
+      - name: aboutBody
+        label: About section
+        type: rich-text
+        options:
+          format: markdown
 
   - name: portfolio
     label: Portfolio
     type: file
-    path: content/portfolio.json
+    path: content/Portfolio.json
     format: json
     fields:
       - name: projects
@@ -46,24 +130,43 @@
           - name: problem
             label: Problem statement
             type: rich-text
+            options:
+              format: markdown
           - name: observation
             label: User observations
             type: rich-text
+            options:
+              format: markdown
           - name: solution
             label: Proposed solution
             type: rich-text
+            options:
+              format: markdown
           - name: userJourney
             label: User journey
             type: rich-text
+            options:
+              format: markdown
           - name: businessImpact
             label: Business impact
             type: rich-text
+            options:
+              format: markdown
           - name: successMetrics
             label: Success metrics
             type: rich-text
+            options:
+              format: markdown
           - name: coverImage
             label: Cover image
             type: image
+            options:
+              path: /
+              extensions: [jpg, jpeg, png, webp]
           - name: featured
             label: Feature on homepage
             type: boolean
+
+settings:
+  content:
+    merge: true
