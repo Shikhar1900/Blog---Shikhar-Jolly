@@ -1,0 +1,22 @@
+
+{
+  "projects": [
+    {
+      "slug": "upi-contextual-payment-notes",
+      "title": "Making UPI payments more contextual",
+      "type": "Feature proposal",
+      "product": "UPI Payments",
+      "category": "Fintech",
+      "status": "Concept",
+      "excerpt": "Exploring how contextual payment notes could make everyday UPI transactions more useful.",
+      "problem": "",
+      "observation": "",
+      "solution": "",
+      "userJourney": "",
+      "businessImpact": "",
+      "successMetrics": "",
+      "coverImage": "",
+      "featured": true
+    }
+  ]
+}
