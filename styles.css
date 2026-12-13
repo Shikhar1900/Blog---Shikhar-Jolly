@@ -13,3 +13,166 @@
 @media(max-width:760px){.about-inner{grid-template-columns:1fr;gap:30px}.about-profile{flex-direction:row;align-items:center;gap:24px}.about-profile-image{width:132px;aspect-ratio:3/4}.about-mark{font-size:70px}}
 
 .about-actions{margin-top:1.5rem}.about-actions .button{display:inline-flex;align-items:center;gap:.75rem;text-decoration:none}
+
+/* ==============================
+   PORTFOLIO PAGE
+================================= */
+
+.portfolio-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.portfolio-hero {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.portfolio-hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.portfolio-hero h1 span {
+    color: #777;
+}
+
+.portfolio-intro {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #777;
+    max-width: 600px;
+}
+
+
+/* FILTERS */
+
+.portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 9px 18px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.filter-btn.active {
+    background: #222;
+    color: white;
+    border-color: #222;
+}
+
+
+/* PROJECT GRID */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+}
+
+.project-card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image-link {
+    display: block;
+    overflow: hidden;
+    background: #f4f4f4;
+}
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.project-content h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.project-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.project-link {
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #eee;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .portfolio-container {
+        padding: 45px 18px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-hero {
+        margin-bottom: 40px;
+    }
+
+    .project-content h2 {
+        font-size: 20px;
+    }
+
+}
+
