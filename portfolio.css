@@ -1,0 +1,268 @@
+/* =================================
+   IDEA ATLAS — PORTFOLIO
+================================= */
+
+.portfolio-hero {
+    padding-top: 85px;
+    padding-bottom: 75px;
+    max-width: 1120px;
+}
+
+.portfolio-hero h1 {
+    max-width: 700px;
+}
+
+.portfolio-hero > p:last-child {
+    max-width: 580px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #666b69;
+}
+
+
+/* PROJECT SECTION */
+
+.portfolio-projects {
+    padding-top: 35px;
+    padding-bottom: 110px;
+}
+
+.portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 32px;
+}
+
+
+/* PROJECT GRID */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.portfolio-card {
+    background: #eeebe2;
+    min-width: 0;
+    transition: transform .25s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #e9e5d9;
+}
+
+.portfolio-card-content {
+    padding: 25px 26px 28px;
+}
+
+.portfolio-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font: 9px var(--mono);
+    letter-spacing: .08em;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.portfolio-card-category {
+    color: var(--blue);
+    text-transform: uppercase;
+}
+
+.portfolio-card h3 {
+    font: 600 27px/1.2 var(--serif);
+    letter-spacing: -.035em;
+    margin-bottom: 13px;
+}
+
+.portfolio-card-description {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #666b69;
+    margin-bottom: 24px;
+}
+
+.portfolio-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--line);
+    padding-top: 17px;
+}
+
+.portfolio-card-footer .text-link {
+    font-size: 10px;
+}
+
+.portfolio-status {
+    font: 9px var(--mono);
+    color: var(--muted);
+    letter-spacing: .06em;
+}
+
+
+/* FEATURED PROJECT */
+
+.portfolio-card.featured-project {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.featured-project .portfolio-card-image {
+    height: 100%;
+    min-height: 300px;
+    aspect-ratio: auto;
+}
+
+.featured-project .portfolio-card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+}
+
+.featured-project .portfolio-card h3 {
+    font-size: 34px;
+}
+
+
+/* EMPTY STATE */
+
+#portfolio-empty {
+    padding: 35px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =================================
+   CASE STUDY
+================================= */
+
+.case-study-page {
+    max-width: 900px;
+    padding-top: 65px;
+    padding-bottom: 100px;
+}
+
+.case-study-back {
+    display: inline-block;
+    margin-bottom: 40px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue);
+}
+
+.case-study-header {
+    margin-bottom: 40px;
+}
+
+.case-study-header h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    max-width: 850px;
+}
+
+.case-study-deck {
+    max-width: 720px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666b69;
+}
+
+.case-study-cover {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 55px;
+}
+
+.case-study-body {
+    max-width: 720px;
+}
+
+.case-study-section {
+    margin-bottom: 45px;
+}
+
+.case-study-section h2 {
+    font-size: 32px;
+    margin-bottom: 17px;
+}
+
+.case-study-section p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #555e63;
+}
+
+.case-study-section ul {
+    padding-left: 22px;
+    line-height: 2;
+    color: #555e63;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+
+    .portfolio-hero {
+        padding-top: 60px;
+        padding-bottom: 45px;
+    }
+
+    .portfolio-projects {
+        padding-top: 20px;
+        padding-bottom: 70px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .portfolio-card.featured-project {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+    }
+
+    .featured-project .portfolio-card-image {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .featured-project .portfolio-card-content {
+        padding: 25px;
+    }
+
+    .featured-project .portfolio-card h3 {
+        font-size: 27px;
+    }
+
+    .portfolio-card h3 {
+        font-size: 24px;
+    }
+
+    .case-study-page {
+        padding-top: 40px;
+        padding-bottom: 70px;
+    }
+
+    .case-study-section h2 {
+        font-size: 27px;
+    }
+
+}
