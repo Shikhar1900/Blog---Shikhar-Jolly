@@ -1,15 +1,12 @@
-media:
-  input: media
-  output: /media
-content:
-  - name: articles
-    label: Articles
+
+  - name: portfolio
+    label: Portfolio
     type: file
-    path: content/articles.json
+    path: content/portfolio.json
     format: json
     fields:
-      - name: articles
-        label: Articles
+      - name: projects
+        label: Projects
         type: object
         list: true
         fields:
@@ -18,81 +15,55 @@ content:
             type: string
             required: true
           - name: title
-            label: Title
+            label: Project title
             type: string
             required: true
-          - name: category
-            label: Category
+          - name: type
+            label: Project type
             type: select
             options:
               values:
-                - Tech
-                - Business
-                - Ideas
-          - name: date
-            label: Publication date
-            type: date
-          - name: readingTime
-            label: Reading time (minutes)
-            type: number
-          - name: featured
-            label: Featured on homepage
-            type: boolean
+                - Feature proposal
+                - New product idea
+          - name: product
+            label: Existing product
+            type: string
+          - name: category
+            label: Category
+            type: string
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - Concept
+                - Research
+                - In progress
+                - Published
           - name: excerpt
             label: Short summary
             type: text
-          - name: coverLabel
-            label: Cover label
-            type: string
+          - name: problem
+            label: Problem statement
+            type: rich-text
+          - name: observation
+            label: User observations
+            type: rich-text
+          - name: solution
+            label: Proposed solution
+            type: rich-text
+          - name: userJourney
+            label: User journey
+            type: rich-text
+          - name: businessImpact
+            label: Business impact
+            type: rich-text
+          - name: successMetrics
+            label: Success metrics
+            type: rich-text
           - name: coverImage
             label: Cover image
             type: image
-            options:
-              path: /
-              extensions: [jpg, jpeg, png, webp]          
-          - name: body
-            label: Article body
-            type: rich-text
-            options:
-              format: markdown
-              path: /
-              extensions: [jpg, jpeg, png, webp]
-  - name: site
-    label: Site settings
-    type: file
-    path: content/site.json
-    format: json
-    fields:
-      - name: siteName
-        label: Publication name
-        type: string
-      - name: tagline
-        label: Tagline
-        type: string
-      - name: author
-        label: Author name
-        type: string
-      - name: description
-        label: Site description
-        type: text
-      - name: aboutHeadingFirst
-        label: About heading (first line)
-        type: string
-      - name: aboutHeadingSecond
-        label: About heading (second line)
-        type: string
-      - name: aboutBody
-        label: About biography
-        type: text
-      - name: aboutSignature
-        label: About signature
-        type: string
-      - name: profileImage
-        label: Profile image path
-        type: string
-      - name: resumeFile
-        label: Resume PDF path
-        type: string
-settings:
-  content:
-    merge: true
+          - name: featured
+            label: Feature on homepage
+            type: boolean
