@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Idea Atlas</title>
+
+    <meta name="description"
+          content="Explore product case studies, AI experiments and projects by Shikhar Jolly.">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">Idea Atlas</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#articles">Articles</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="index.html#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Portfolio Introduction -->
+    <main class="portfolio-container">
+
+        <section class="portfolio-hero">
+
+            <p class="eyebrow">SELECTED WORK</p>
+
+            <h1>Ideas into <span>Experiences.</span></h1>
+
+            <p class="portfolio-intro">
+                A collection of product explorations, case studies,
+                business problems and experiments.
+            </p>
+
+        </section>
+
+
+        <!-- Category Filters -->
+        <section class="portfolio-section">
+
+            <div class="portfolio-filters" id="portfolio-filters">
+                <button class="filter-btn active"
+                        data-category="All">All</button>
+            </div>
+
+            <!-- Projects will load here -->
+            <div class="portfolio-grid" id="portfolio-grid">
+
+                <p>Loading projects...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>© 2026 Idea Atlas. A map for curious minds.</p>
+    </footer>
+
+
+    <script src="portfolio.js" defer></script>
+
+</body>
+</html>
