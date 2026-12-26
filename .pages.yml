@@ -157,6 +157,11 @@ content:
             type: rich-text
             options:
               format: markdown
+          - name: body
+            label: Complete Case Study
+            type: rich-text
+            options:
+              format: markdown     
           - name: coverImage
             label: Cover image
             type: image
