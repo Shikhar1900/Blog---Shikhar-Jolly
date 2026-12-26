@@ -42,12 +42,29 @@ async function loadCaseStudy() {
         document.title = `${project.title} | Idea Atlas`;
 
         const sections = [
-            ["Problem", project.problem],
-            ["Key Observation", project.observation],
-            ["Proposed Solution", project.solution],
-            ["User Journey", project.userJourney],
-            ["Business Impact", project.businessImpact],
-            ["Success Metrics", project.successMetrics]
+            const articleBody = markdown(project.body || "");
+
+container.innerHTML = `
+  <a class="case-study-back" href="portfolio.html">← Back to Portfolio</a>
+
+  <header class="case-study-header">
+    <p class="eyebrow">${project.category || ""}</p>
+    <h1>${project.title || ""}</h1>
+    <p class="case-study-deck">${project.excerpt || ""}</p>
+  </header>
+
+  ${project.coverImage ? `
+    <img
+      class="case-study-cover"
+      src="${project.coverImage}"
+      alt="${project.title || "Project cover"}"
+    >
+  ` : ""}
+
+  <article class="case-study-body">
+    ${articleBody}
+  </article>
+`;
         ];
 
         caseStudyContainer.innerHTML = `
