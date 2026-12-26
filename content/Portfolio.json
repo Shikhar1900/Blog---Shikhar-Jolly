@@ -1,4 +1,3 @@
-
 {
   "projects": [
     {
@@ -15,9 +14,10 @@
       "userJourney": "",
       "businessImpact": "",
       "successMetrics": "",
-      "body": "Your complete case-study content in Markdown goes here.",
+      "body": "",
       "coverImage": "",
-      "featured": true
+      "featured": true,
+      "articleUrl": "portfolio/google-pay-post-payment-notes.html"
     }
   ]
 }
