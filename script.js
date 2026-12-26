@@ -36,11 +36,13 @@ const esc = s =>
 function markdown(md) {
   const inline = s =>
     esc(s)
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
+        '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
       .replace(/\*(.+?)\*/g, '<em>$1</em>');
 
   const lines = String(md || '').split(/\r?\n/);
-  let out = '', para = [], listType = null, list = [];
+  let out = '', para = [], listType = null, list = [], quote = [];
 
   const flushPara = () => {
     if (para.length) {
@@ -60,15 +62,31 @@ function markdown(md) {
     }
   };
 
+  const flushQuote = () => {
+    if (quote.length) {
+      out += '<blockquote><p>' + quote.map(inline).join('<br>') + '</p></blockquote>';
+      quote = [];
+    }
+  };
+
   for (const line of lines) {
     const t = line.trim();
 
     if (!t) {
       flushPara();
       flushList();
+      flushQuote();
       continue;
     }
 
+    if (t.startsWith('> ')) {
+      flushPara();
+      flushList();
+      quote.push(t.slice(2));
+      continue;
+    }
+
+    flushQuote();
     const h = t.match(/^(#{1,3})\s+(.+)$/);
 
     if (h) {
@@ -86,9 +104,7 @@ function markdown(md) {
     if (ol || ul) {
       flushPara();
       const type = ol ? 'ol' : 'ul';
-
       if (listType && listType !== type) flushList();
-
       listType = type;
       list.push((ol || ul)[1]);
       continue;
@@ -100,7 +116,7 @@ function markdown(md) {
 
   flushPara();
   flushList();
-
+  flushQuote();
   return out;
 }
 
