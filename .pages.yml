@@ -102,6 +102,9 @@ content:
             label: Project title
             type: string
             required: true
+          - name: articleUrl
+            label: Standalone article page
+            type: string
           - name: type
             label: Project type
             type: select
