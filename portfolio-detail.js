@@ -23,7 +23,7 @@ async function loadCaseStudy() {
             throw new Error("Project not specified");
         }
 
-        const response = await fetch("content/portfolio.json");
+        const response = await fetch("content/Portfolio.json");
 
         if (!response.ok) {
             throw new Error("Unable to load portfolio data");
