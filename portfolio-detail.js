@@ -86,7 +86,7 @@ async function loadCaseStudy() {
 
                             <h2>${escapeHTML(heading)}</h2>
 
-                            <p>${escapeHTML(content)}</p>
+                            <div class="case-study-copy">${markdown(content)}</div>
 
                         </article>
                     ` : ""
