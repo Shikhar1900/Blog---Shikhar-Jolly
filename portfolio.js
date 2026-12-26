@@ -21,7 +21,9 @@ function renderPortfolio() {
     .sort((a, b) => Number(b.featured) - Number(a.featured));
 
   portfolioGrid.innerHTML = filtered.map(p => {
-    const url = `portfolio-detail.html?slug=${encodeURIComponent(p.slug)}`;
+    const url = p.articleUrl
+      ? escapePortfolioHTML(p.articleUrl)
+      : `portfolio-detail.html?slug=${encodeURIComponent(p.slug)}`;
 
     return `
       <article class="portfolio-card">
