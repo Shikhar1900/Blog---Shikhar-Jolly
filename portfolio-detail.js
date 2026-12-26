@@ -36,13 +36,10 @@ async function loadCaseStudy() {
             ["Success Metrics", project.successMetrics]
         ];
 
-        // Prefer the complete Markdown case study when supplied.
-        // Otherwise retain the original section-based CMS fields.
         const bodyText = String(project.body || "").trim();
         const isBodyPlaceholder =
             !bodyText ||
             bodyText === "Your complete case-study content in Markdown goes here.";
-
         const hasSections = sections.some(([, content]) => String(content || "").trim());
 
         const bodyMarkup = !isBodyPlaceholder
@@ -66,18 +63,57 @@ async function loadCaseStudy() {
             <a href="portfolio.html" class="case-study-back">← Back to Portfolio</a>
 
             <header class="case-study-header">
-                <p class="eyebrow">${escapeHTML(project.category || project.type || "")}</p>
+                <p class="eyebrow">Independent feature proposal / ${escapeHTML(project.category || "Fintech")} / UPI payments</p>
                 <h1>${escapeHTML(project.title || "Untitled project")}</h1>
                 <p class="case-study-deck">${escapeHTML(project.excerpt || "")}</p>
-                ${project.coverImage ? `
-                    <img class="case-study-cover"
-                         src="${escapeHTML(project.coverImage)}"
-                         alt="${escapeHTML(project.title || "Project cover")}">
-                ` : ""}
+                <div class="case-study-meta">
+                    <span>Product feature proposal</span>
+                    <span>UX design</span>
+                    <span>Dark-theme wireframes</span>
+                    <span>${escapeHTML(project.status || "Concept / Wireframes")}</span>
+                </div>
             </header>
+
+            ${project.coverImage ? `
+                <img class="case-study-cover"
+                     src="${escapeHTML(project.coverImage)}"
+                     alt="${escapeHTML(project.title || "Project cover")}">
+            ` : `
+                <div class="case-study-cover-placeholder">
+                    <strong>Hero visual / Figma cover image placeholder</strong>
+                    <span>Replace with a selected frame, mockup composition or exported Figma image.</span>
+                </div>
+            `}
 
             ${bodyMarkup}
         `;
+
+        // Build a working table of contents from the article headings.
+        const articleBody = caseStudyContainer.querySelector(".case-study-body");
+        if (articleBody) {
+            const headings = [...articleBody.querySelectorAll("h2, h3")];
+            if (headings.length) {
+                const toc = document.createElement("nav");
+                toc.className = "case-study-toc";
+                toc.setAttribute("aria-label", "On this page");
+
+                headings.forEach((heading, index) => {
+                    heading.id = `case-section-${index + 1}`;
+                });
+
+                toc.innerHTML = `
+                    <p class="case-study-toc-label">On this page</p>
+                    <ol>
+                        ${headings.map((heading, index) => `
+                            <li class="${heading.tagName.toLowerCase()}">
+                                <a href="#case-section-${index + 1}">${escapeHTML(heading.textContent)}</a>
+                            </li>
+                        `).join("")}
+                    </ol>
+                `;
+                caseStudyContainer.insertBefore(toc, articleBody);
+            }
+        }
     } catch (error) {
         console.error(error);
         caseStudyContainer.innerHTML = `
