@@ -266,3 +266,32 @@
     }
 
 }
+.case-study-copy {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #555e63;
+}
+
+.case-study-copy p {
+  margin-bottom: 16px;
+}
+
+.case-study-copy ul,
+.case-study-copy ol {
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.case-study-copy li {
+  margin-bottom: 8px;
+}
+
+.case-study-copy h2,
+.case-study-copy h3 {
+  margin: 24px 0 12px;
+}
+
+.case-study-copy img {
+  max-width: 100%;
+  height: auto;
+}
