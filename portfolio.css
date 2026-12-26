@@ -325,3 +325,126 @@
         padding: 25px;
     }
 }
+
+
+/* GOOGLE PAY CASE STUDY — ARTICLE PRESENTATION */
+.case-study-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 24px;
+}
+
+.case-study-meta span {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 6px 11px;
+    color: var(--muted);
+    font: 9px var(--mono);
+    letter-spacing: .04em;
+}
+
+.case-study-cover-placeholder {
+    min-height: 230px;
+    margin: 22px 0 55px;
+    padding: 30px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background:
+        radial-gradient(ellipse at 75% 25%, rgba(75, 111, 190, .13), transparent 42%),
+        linear-gradient(135deg, #eeebe2, #e7e3d9 65%);
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.case-study-cover-placeholder strong {
+    font: 600 18px var(--serif);
+    color: var(--ink);
+}
+
+.case-study-cover-placeholder span {
+    max-width: 460px;
+    font-size: 12px;
+    color: #666b69;
+}
+
+.case-study-toc {
+    max-width: 720px;
+    margin: 0 0 42px;
+    padding: 22px 25px;
+    background: #eeebe2;
+    border: 1px solid var(--line);
+}
+
+.case-study-toc-label {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font: 9px var(--mono);
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.case-study-toc ol {
+    columns: 2;
+    column-gap: 28px;
+    margin: 0;
+    padding-left: 18px;
+}
+
+.case-study-toc li {
+    break-inside: avoid;
+    padding: 3px 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.case-study-toc li.h3 {
+    padding-left: 10px;
+    list-style-type: circle;
+}
+
+.case-study-toc a {
+    color: var(--ink);
+}
+
+.case-study-copy blockquote {
+    margin: 22px 0;
+    padding: 15px 20px;
+    border-left: 3px solid var(--blue);
+    background: #eeebe2;
+    color: var(--ink);
+}
+
+.case-study-copy blockquote p {
+    margin: 0;
+}
+
+.case-study-copy a {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.case-study-copy h2 {
+    scroll-margin-top: 28px;
+    margin-top: 42px;
+}
+
+.case-study-copy h3 {
+    scroll-margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    .case-study-toc ol {
+        columns: 1;
+    }
+
+    .case-study-cover-placeholder {
+        min-height: 180px;
+        padding: 22px;
+    }
+}
