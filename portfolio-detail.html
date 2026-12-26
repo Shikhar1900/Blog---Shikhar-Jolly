@@ -1,44 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f4ec">
 
-    <title>Project Case Study | Idea Atlas</title>
+  <title>Project Case Study | Idea Atlas</title>
 
-    <meta name="description"
-          content="Explore product case studies and projects on Idea Atlas.">
+  <meta name="description"
+        content="Explore product case studies on Idea Atlas.">
 
-    <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 
 <body>
+  <div class="topline">
+    <span>AN INDEPENDENT PUBLICATION</span>
+    <span class="topline-right">
+      CURIOUS BY DEFAULT <span class="spark">✳</span>
+    </span>
+  </div>
 
-    <header class="site-header">
-        <nav class="navbar">
-            <a href="index.html" class="logo">Idea Atlas</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ia</span>
+      <span>idea atlas<span class="brand-dot">.</span></span>
+    </a>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="index.html#articles">Articles</a>
-                <a href="portfolio.html">Portfolio</a>
-                <a href="index.html#about">About</a>
-            </div>
-        </nav>
-    </header>
+    <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
 
-    <main class="case-study-container" id="case-study">
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#latest">Read</a>
+      <a href="index.html#topics">Explore topics</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="index.html#about">About</a>
+      <a href="mailto:jollyshikhar@gmail.com">Contact</a>
+    </nav>
+  </header>
 
-        <p>Loading case study...</p>
+  <main class="case-study-page wrap" id="case-study">
+    <p>Loading case study...</p>
+  </main>
 
-    </main>
+  <footer class="site-footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ia</span>
+      <span>idea atlas<span class="brand-dot">.</span></span>
+    </a>
 
-    <footer class="site-footer">
-        <p>© 2026 Idea Atlas. A map for curious minds.</p>
-    </footer>
+    <span>MADE WITH CURIOSITY <span class="spark">✳</span></span>
+    <a href="#" class="back-top">BACK TO TOP ↑</a>
+    <span class="copyright">
+      © <span id="year"></span> IDEA ATLAS
+    </span>
+  </footer>
 
-    <script src="portfolio-detail.js" defer></script>
-
+  <script src="script.js" defer></script>
+  <script src="portfolio-detail.js" defer></script>
 </body>
 </html>
