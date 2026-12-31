@@ -448,3 +448,24 @@
         padding: 22px;
     }
 }
+
+
+/* Markdown screenshots in portfolio case studies */
+.case-study-image {
+    margin: 24px 0 32px;
+    padding: 12px;
+    background: #eeebe2;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.case-study-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 820px;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 4px;
+}
